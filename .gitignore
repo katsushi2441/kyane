@@ -1,0 +1,6 @@
+outputs/
+*.sqlite
+kyane_data/
+public/kyane_config.php
+__pycache__/
+.env
